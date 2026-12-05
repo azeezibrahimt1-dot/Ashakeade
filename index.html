@@ -39,6 +39,12 @@
 <div id="items"></div>
 <div class="total"><span>Total</span><span id="total">₦0</span></div>
 <button class="checkout" id="checkout">Place order</button>
+       <div id="receipt-box" style="display:none;background:#064e3b;color:#ecfdf5;padding:14px;border-radius:8px;margin-bottom:14px;">
+  <strong>Order Ready!</strong> <span id="receipt-summary"></span><br>
+  <button onclick="sendToWhatsApp()" style="margin-top:8px;background:#22c55e;color:#fff;padding:8px 14px;border:none;border-radius:6px;cursor:pointer;">
+    Confirm &amp; Open WhatsApp
+  </button>
+       </div>
 <div id="msg" role="status"></div>
 </aside>
 
