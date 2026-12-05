@@ -71,3 +71,15 @@ $("checkout").onclick = () => {
 };
 
 render();
+function searchStore() {
+  const q = document.getElementById("store-search").value.toLowerCase();
+  const matches = products.filter(p =>
+    p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q)
+  );
+  renderFilteredProducts(matches); // Pass filtered list to your existing card renderer
+}
+
+function showOrderConfirmation(total, itemCount) {
+  document.getElementById("receipt-summary").innerText = `${itemCount} item(s) — Total: ₦${total.toLocaleString()}`;
+  document.getElementById("receipt-box").style.display = "block";
+}
